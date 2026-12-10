@@ -1,5 +1,5 @@
 # 🎓 Viva Questions & Answers
-## Book Recommendation System — Rithish K (711524BCS143)
+## Book Recommendation System — Rithish K
 
 ---
 

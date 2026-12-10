@@ -1,6 +1,6 @@
 # ============================================================
 # Book Recommendation System - Flask Backend
-# Author: Rithish K | Register No: 711524BCS143
+# Author: Rithish K
 # Course: Artificial Intelligence and Machine Learning
 # ============================================================
 
@@ -110,7 +110,7 @@ def health():
 if __name__ == '__main__':
     print("\n" + "="*50)
     print("  Book Recommendation System")
-    print("  Author: Rithish K | 711524BCS143")
+    print("  Author: Rithish K")
     print("  Open: http://127.0.0.1:5000")
     print("="*50 + "\n")
     app.run(debug=True, host='0.0.0.0', port=5000)

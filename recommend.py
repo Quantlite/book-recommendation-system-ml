@@ -1,6 +1,6 @@
 # ============================================================
 # Book Recommendation System - ML Model
-# Author: Rithish K | Register No: 711524BCS143
+# Author: Rithish K
 # Course: Artificial Intelligence and Machine Learning
 # ============================================================
 

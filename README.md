@@ -1,7 +1,7 @@
 # 📚 Book Recommendation System using Machine Learning
 
 > A content-based book recommendation web app built with Python, scikit-learn, and Flask.
-> **Author:** Rithish K | **Register No:** 711524BCS143 | **Course:** AIML
+> **Author:** Rithish K | **Course:** AIML
 
 ---
 

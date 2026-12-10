@@ -1,6 +1,6 @@
 // ============================================================
 // Book Recommendation System - Frontend JS
-// Author: Rithish K | 711524BCS143
+// Author: Rithish K
 // ============================================================
 
 // Allow pressing Enter to trigger search
